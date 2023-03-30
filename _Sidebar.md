@@ -1,2 +1,3 @@
-[[AI and ML|AI and ML]]
+[[AI and ML]]
+
 [[Java]]

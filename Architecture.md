@@ -15,3 +15,28 @@
 * https://microservices.io/
 * https://microservices.io/microservices.io/book
 
+# Well Architecture Cloud Frameworks
+[Azure](https://learn.microsoft.com/en-us/azure/architecture/framework/): 
+* Reliability
+* Security
+* Cost Optimization
+* Operational Excellence
+* Performance Efficiency
+[AWS](https://aws.amazon.com/architecture/well-architected/?wa-lens-whitepapers.sort-by=item.additionalFields.sortDate&wa-lens-whitepapers.sort-order=desc&wa-guidance-whitepapers.sort-by=item.additionalFields.sortDate&wa-guidance-whitepapers.sort-order=desc): 
+* Reliability
+* Security
+* Cost Optimization
+* Operational Excellence
+* Performance Efficiency
+* Sustainability
+[GCP](http://gcp/):
+* Reliability
+* Security, Privacy and Compliance
+* Cost Optimization
+* Operational Excellence
+* Performance Optimization
+* System Design (underpins the other 5 pillars)
+
+
+
+

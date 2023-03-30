@@ -6,6 +6,7 @@
 
 * https://aws.amazon.com/machine-learning/mlu/ - AWS Machine Learning University
 ** Tabular Data Class is a good place to start after setting up the environment
+** https://www.youtube.com/watch?v=-DKydfPFqBM&list=PL8P_Z6C4GcuVQZCYf_ZnMoIWLLKGx9Mi2&index=8 - Using Jupyter Notebooks on SageMaker
 * https://www.learndatasci.com/best-artificial-intelligence-ai-courses/
 * https://www.coursera.org/specializations/deep-learning?irclickid=WszVNtRVFxyNUCYTHj3MU3mkUkA3NTS1yXr-wY0&irgwc=1&utm_medium=partners&utm_source=impact&utm_campaign=1359989&utm_content=b2c
 

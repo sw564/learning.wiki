@@ -10,6 +10,14 @@
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/category/messaging?source=recommendations
 
+## Kubernetes Patterns
+
+* Init Containers
+* Sidecars
+* Adapter
+* Ambasador
+
+
 # Microservices
 
 * https://microservices.io/
